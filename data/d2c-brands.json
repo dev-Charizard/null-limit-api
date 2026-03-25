@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ugmonk",
+    "domain": "ugmonk.com",
+    "name": "Ugmonk",
+    "founder": {
+      "name": "Jeff Sheldon",
+      "email": "jeff@ugmonk.com"
+    },
+    "platform": "Shopify",
+    "category": "desk-productivity",
+    "ships_to": [
+      "USA",
+      "Canada",
+      "UK",
+      "EU",
+      "Australia"
+    ],
+    "ships_globally": true,
+    "revenue_estimate": "$1M-$3M/yr",
+    "aov": "$80-$200+",
+    "landed_cost_at_checkout": false,
+    "zonos_fit_score": 8,
+    "pain_point": "High AOV products, UK/EU customers hit surprise duties at delivery",
+    "pitch_angle": "Show total delivered cost upfront. Reduce international cart abandonment on $80-200 orders.",
+    "checkout_verified": true,
+    "checkout_verified_date": "2026-03-24",
+    "checkout_verified_country": "GB",
+    "verification_method": "Live browser checkout test — UK address SW1A 2AA",
+    "tech_stack": [
+      "Shopify"
+    ],
+    "notes": "Small team, founder-led, premium brand. High integrity fit for Zonos pitch.",
+    "verified": true,
+    "source": "manual checkout verification"
+  },
+  {
+    "id": "tentree",
+    "domain": "tentree.com",
+    "name": "Tentree",
+    "founder": {
+      "name": "Derrick Emsley",
+      "email": "derrick@tentree.com"
+    },
+    "platform": "Shopify",
+    "ships_to": [
+      "USA",
+      "Canada",
+      "UK",
+      "EU",
+      "Australia",
+      "Global"
+    ],
+    "ships_globally": true,
+    "revenue_estimate": "$10M-$50M/yr",
+    "category": "apparel",
+    "landed_cost_at_checkout": false,
+    "zonos_fit_score": null,
+    "pain_point": "Global B Corp shipping to 100+ countries, no verified landed cost tool detected",
+    "pitch_angle": "Massive international footprint with complex cross-border compliance — Zonos automates duty calculation for all markets at once",
+    "checkout_verified": false,
+    "checkout_verified_date": null,
+    "verification_method": "manual",
+    "notes": "B Corp certified, factories in 6 countries, strong sustainability positioning",
+    "verified": false,
+    "created_date": "2026-03-25",
+    "source": "manual"
+  },
+  {
+    "id": "cuts-clothing",
+    "domain": "cutsclothing.com",
+    "name": "Cuts Clothing",
+    "founder": {
+      "name": "Steven Borrelli",
+      "email": "steven@cutsclothing.com"
+    },
+    "platform": "Shopify",
+    "category": "mens-apparel",
+    "ships_to": [
+      "USA",
+      "Canada",
+      "UK",
+      "Australia",
+      "EU"
+    ],
+    "ships_globally": true,
+    "revenue_estimate": "$10M-$30M/yr",
+    "aov": "$80-$150",
+    "team_size": "50-100",
+    "funding": "Funded (Series A)",
+    "landed_cost_at_checkout": false,
+    "zonos_fit_score": 9,
+    "pain_point": "Premium mens apparel, high AOV — customers hit surprise duties on $80-150 orders internationally. No landed cost tool detected.",
+    "pitch_angle": "Your $100+ shirts become $130+ after surprise duties in UK/EU. Zonos shows final cost at checkout — clients see 25-40% lift in international conversion.",
+    "checkout_verified": false,
+    "checkout_verified_date": null,
+    "verification_method": "manual-research — needs live checkout test",
+    "tech_stack": [
+      "Shopify",
+      "Klaviyo",
+      "Attentive"
+    ],
+    "notes": "Founded 2016 by Steven Borrelli. For the Sport of Business positioning. Competitor Tommy John raised $20M Oct 2025. Strong international demand.",
+    "verified": false,
+    "created_date": "2026-03-24",
+    "source": "web-research"
+  }
+]

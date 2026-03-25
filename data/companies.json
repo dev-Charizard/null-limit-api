@@ -1,0 +1,46 @@
+[
+  {
+    "id": "zonos",
+    "domain": "zonos.com",
+    "name": "Zonos",
+    "type": "saas",
+    "category": "cross-border",
+    "product": "Landed cost automation, duty/tax calculation, cross-border checkout",
+    "contacts": [
+      { "name": "Clint Reid", "title": "Founder & CEO", "email": "clint@zonos.com" },
+      { "name": "Bryce Warning", "title": "Interim VP Sales / VP Revenue Operations", "email": "bryce@zonos.com" }
+    ],
+    "revenue_estimate": "$27.3M (2026)",
+    "team_size": "~107",
+    "hq": "St. George, Utah",
+    "funding": "$69M (Silversmith Capital)",
+    "tech_stack": ["Kubernetes", "Salesforce", "PostgreSQL", "Stripe", "GraphQL"],
+    "icp": "D2C Shopify brands shipping internationally without landed cost tools",
+    "outreach_status": "initiated",
+    "outreach_date": "2026-03-24",
+    "notes": "CEO Clint Reid spoke at Manifest 2026. CRO role confirmed on Crunchbase.",
+    "verified": true,
+    "verified_date": "2026-03-24",
+    "source": "manual research + Crunchbase + ZoomInfo + LeadIQ"
+  },
+  {
+    "id": "flavorcloud",
+    "domain": "flavorcloud.com",
+    "name": "FlavorCloud",
+    "type": "saas",
+    "category": "cross-border",
+    "product": "AI-powered cross-border commerce OS, DDP shipping, HS code classification, customs compliance",
+    "contacts": [],
+    "revenue_estimate": "undisclosed",
+    "team_size": "51-200",
+    "hq": "Seattle, WA",
+    "founded": 2018,
+    "hiring_signals": ["Director Global Trade Compliance", "Partner Ops Manager (March 2026)"],
+    "icp": "Enterprise D2C brands, 3PLs, Shopify merchants needing full cross-border OS",
+    "outreach_status": "pending",
+    "notes": "Positioning aggressively as AI-era company. ShipBob integration partner.",
+    "verified": true,
+    "verified_date": "2026-03-24",
+    "source": "manual research + LinkedIn"
+  }
+]

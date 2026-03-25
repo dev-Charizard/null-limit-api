@@ -1,0 +1,23 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "Verified intelligence for AI agents and developers across two domains: - Cross-border e-commerce (D2C brands, SaaS companies, checkout verification) - AI agent / OpenClaw ecosystem (skill configs, agent patterns, setup knowledge)",
+  "main": "auth.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "stripe": "^20.4.1",
+    "uuid": "^13.0.0"
+  }
+}
